@@ -15,7 +15,9 @@
       "routes/services": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
       "routes/memberships": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
       "routes/cafe": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
-      "routes/contact": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0"
+      "routes/contact": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
+      "routes/employment": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
+      "routes/privacy": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0"
     },
     "routes": {
       "root": {
@@ -77,13 +79,31 @@
         "config": {
           "runtime": "nodejs"
         }
+      },
+      "routes/employment": {
+        "id": "routes/employment",
+        "parentId": "root",
+        "file": "app/routes/employment.tsx",
+        "path": "employment",
+        "config": {
+          "runtime": "nodejs"
+        }
+      },
+      "routes/privacy": {
+        "id": "routes/privacy",
+        "parentId": "root",
+        "file": "app/routes/privacy.tsx",
+        "path": "privacy",
+        "config": {
+          "runtime": "nodejs"
+        }
       }
     }
   },
   "reactRouterConfig": {
-    "appDirectory": "/Users/arthurturnbull/Developer/timeout-membership/app",
+    "appDirectory": "/workspace/app",
     "basename": "/",
-    "buildDirectory": "/Users/arthurturnbull/Developer/timeout-membership/build",
+    "buildDirectory": "/workspace/build",
     "future": {
       "unstable_optimizeDeps": false,
       "unstable_subResourceIntegrity": false,
@@ -133,6 +153,18 @@
         "parentId": "root",
         "file": "routes/contact.tsx",
         "path": "contact"
+      },
+      "routes/employment": {
+        "id": "routes/employment",
+        "parentId": "root",
+        "file": "routes/employment.tsx",
+        "path": "employment"
+      },
+      "routes/privacy": {
+        "id": "routes/privacy",
+        "parentId": "root",
+        "file": "routes/privacy.tsx",
+        "path": "privacy"
       }
     },
     "routeDiscovery": {
@@ -172,6 +204,14 @@
           {
             "file": "routes/contact.tsx",
             "path": "contact"
+          },
+          {
+            "file": "routes/employment.tsx",
+            "path": "employment"
+          },
+          {
+            "file": "routes/privacy.tsx",
+            "path": "privacy"
           }
         ]
       }
