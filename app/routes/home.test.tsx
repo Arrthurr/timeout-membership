@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import { createRoutesStub } from "react-router";
 import { describe, expect, it } from "vitest";
-import Home from "~/routes/home";
+import Home, { meta } from "~/routes/home";
 
 const HomeRouteStub = createRoutesStub([
   {
@@ -35,5 +35,13 @@ describe("Home", () => {
     expect(giftCards[0].compareDocumentPosition(club) & Node.DOCUMENT_POSITION_FOLLOWING).toBe(
       Node.DOCUMENT_POSITION_FOLLOWING,
     );
+  });
+
+  it("uses the canonical timeoutatshannons.com URL in Open Graph metadata", () => {
+    const tags = meta({} as Parameters<typeof meta>[0]);
+    expect(tags).toContainEqual({
+      property: "og:url",
+      content: "https://timeoutatshannons.com/",
+    });
   });
 });
